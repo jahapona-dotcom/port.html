@@ -1,0 +1,210 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+body{
+    width: 100%;
+    box-sizing: border-box;
+    font-family:open sens;
+    text-decoration: none;
+}
+.top{
+    background-image: url("./developer.png");
+    background-repeat: no-repeat;
+    background-position:left 1.5rem top 1rem;
+    background-size: 4% 95%;
+   
+}
+.up{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+.up h2{
+    padding: 0 8rem;
+font-size: 30px;
+}
+.up__nav a{
+    text-decoration: none;
+    color: black;padding: 0 1rem;
+}
+nav{
+    padding-right: 6rem;
+}
+span{
+    color:orange;
+}
+.up__btn{
+    background-color: orange;
+    padding: 0.6rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+}
+.down{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-top: 2rem;  
+    height: auto;
+}
+.down__content{
+    padding-left:8rem;
+    width: 50%;  
+    text-align: justify;
+}
+.down__content h5{
+ font-size: 25px;
+ padding: 1rem 0;
+}
+.down__content h3{
+ font-size: 40px;
+}
+.down__content p{
+ font-size: 20px;
+ padding: 1rem 0;
+}
+.down__down,.four__btn{
+    border: none;
+    padding:0.6rem 1rem;
+    background-color: orange;
+    border-radius: 5px;
+    color: white;  
+}
+.down__contact{
+    padding:0.6rem 1rem;
+    border-radius: 5px;
+    border: 1px solid orange;
+    color: orange;   
+}
+.down__pic{
+    background-image: url("./header_bg.png");
+    background-repeat: no-repeat;
+    background-size:100% auto; 
+    background-position: bottom left;  
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 400px;
+}
+.down__img{
+max-width: 100%;
+ bottom: 0;
+ display: block;
+ margin-left: auto;
+ width: 80%;
+ height: auto;
+ padding-right: 2rem;
+}
+
+.second{
+    width: 80%;
+    margin: auto;
+    padding: 3rem 0;
+    border: 2px solid black;
+    margin-top: 4rem;
+    border-radius: 5px;
+}
+.sec__body{
+    width: 80%;
+    margin: auto;
+    border: 2px solid black;
+    text-align: center;
+    border-radius: 5px;
+}
+.sec__con h2{
+    padding:1rem 0;
+}
+.sec__card{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 1rem;
+}
+.three{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 3rem 0;
+}
+.three  h2{
+    padding: 1rem 0;
+}
+.thr__card{
+    display: flex;
+    justify-content: space-around;
+    gap: 3rem;
+    text-align: justify;
+    padding: 3rem 0;
+}
+.thr__card h4{
+    padding: 1rem 0;
+    font-size: 20px;
+}
+.four{
+    width: 80%;
+    margin: auto;
+}
+.four__head{
+    text-align: center;
+    padding: 2rem 0;
+}
+.four__body{
+    display: flex;
+    gap: 3rem;
+    text-align: justify;
+    padding: 2rem 0;
+}
+.four__edu h3,.four__exp h3{
+    padding: 1rem 0;
+}
+.exp__div{
+    padding: 1rem 0;
+}
+.four__footer{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 2rem 0;
+}
+.five{
+    padding: 3rem 0;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    gap: 3rem;
+}
+.five__left p{
+    padding: 1rem 0;
+}
+.five__img{
+    display: flex;
+    gap: 1rem;
+}
+.five__img img{
+    background-color: bisque;
+    padding: 0.2rem 0.3rem;
+    border-radius: 5px;
+}
+.five__form{
+    padding: 1rem 0;
+}   
+.five__btn{
+    padding: 0.6rem 1rem;
+    border: none;
+    background-color: orange;
+    color: white;
+    border-radius: 5px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+input,textarea{
+    border-radius: 5px;
+    border: 1px solid orange;
+    padding: .2rem 0;
+}
